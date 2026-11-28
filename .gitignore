@@ -1,2 +1,4 @@
 .obsidian/workspace*
 .obsidian/cache/
+__pycache__/
+*.pyc
