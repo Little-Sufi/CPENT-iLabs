@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" fill="none">
+  <rect x="2" y="2" width="956" height="216" rx="20" fill="#070a12" stroke="#1e293b" stroke-width="2"/>
+  <g transform="translate(52,46)">
+    <rect x="6" y="6" width="116" height="116" rx="28" fill="#090d16" stroke="#f59e0b" stroke-width="3.5"/>
+    <polygon points="64,20 100,40 100,88 64,108 28,88 28,40" fill="#0f172a" stroke="#ef4444" stroke-width="3"/>
+    <circle cx="64" cy="64" r="16" stroke="#f59e0b" stroke-width="3.5"/>
+    <circle cx="64" cy="64" r="5.5" fill="#ef4444"/>
+  </g>
+  <text x="214" y="100" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="40" font-weight="800">CPENT v2 iLabs Vault</text>
+  <text x="216" y="135" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="15" font-weight="600">MODULES 03-14  |  ACTIVE DIRECTORY, PIVOTING, BINARY &amp; IOT LABS</text>
+  <g transform="translate(216,154)"><rect x="0" y="0" width="144" height="26" rx="6" fill="#0f172a" stroke="#f59e0b"/><text x="12" y="17" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11" font-weight="600">DOUBLE PIVOTING</text><rect x="156" y="0" width="120" height="26" rx="6" fill="#0f172a" stroke="#f59e0b"/><text x="168" y="17" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11" font-weight="600">AD KERBEROS</text><rect x="288" y="0" width="144" height="26" rx="6" fill="#0f172a" stroke="#f59e0b"/><text x="300" y="17" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11" font-weight="600">142 LAB MANUALS</text></g>
+</svg>

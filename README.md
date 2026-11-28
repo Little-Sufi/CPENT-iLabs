@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/cpent-vault-banner.svg" alt="CPENT v2 iLabs Vault" width="100%" /></p>
+
 # 🛡️ CPENT v2 iLabs — Practical Penetration Testing Vault
 
 [![Certification](https://img.shields.io/badge/Certification-CPENT%20v2%20%7C%20LPT%20Master-orange?logo=security)](https://www.eccouncil.org/programs/certified-penetration-testing-professional-cpent/)
